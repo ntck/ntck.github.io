@@ -5,6 +5,7 @@
             "icon" : "",
             "head" : "ROOT MESSAGE",
             "hex" : "",
+            "delay": 0,
             "body" : "OH HI HELLO :D<br>OH HI HELLO :D<br>VERY VERY GOOD MORNING<br>SPAVE<br>VERY VERY GOOD MORNING",
             "discard" : false,
             "timestamp" : 1796799517,
