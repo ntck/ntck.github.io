@@ -1,11 +1,11 @@
 {
     "messages" : [
         {
-            "id" : "gaster1",
+            "id" : "hellohello",
             "icon" : "",
             "head" : "",
             "hex" : "",
-            "body" : "ARE YOU THERE?<br><br>ARE WE CONNECTED?<br><br>EXCELLENT.",
+            "body" : "<br><br>hello?<br><br>",
             "discard" : false,
             "timestamp" : 1796799517,
             "threshold" : 12000
