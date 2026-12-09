@@ -1,14 +1,25 @@
 {
     "messages" : [
         {
-            "id" : "loper",
+            "id" : "loper1",
             "icon" : "",
             "head" : "ROOT MESSAGE",
             "hex" : "",
-            "body" : "HI HELLO HELLO<br><br>VERY VERY GOOD MORNING<br>VERY VERY GOOD MORNING<br><br>SPAVE",
+            "body" : "OH HI HELLO :D<br>OH HI HELLO :D<br>VERY VERY GOOD MORNING<br>SPAVE<br>VERY VERY GOOD MORNING",
             "discard" : false,
             "timestamp" : 1796799517,
             "threshold" : 12000
-        }
+        },
+        {
+            "id" : "loper2",
+            "icon" : "",
+            "head" : "ROOT MESSAGE",
+            "hex" : "",
+            "delay": 5,
+            "body" : "ARE YOU A LIVE?<br>ARE YOU A LIVE?<br>ARE YOU PLAYER?",
+            "discard" : false,
+            "timestamp" : 1796799517,
+            "threshold" : 12000
+        },
     ]
 }
