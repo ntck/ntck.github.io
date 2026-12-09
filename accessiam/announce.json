@@ -2,9 +2,7 @@
     "messages" : [
         {
             "id" : "loper1",
-            "icon" : "",
             "head" : "ROOT MESSAGE",
-            "hex" : "",
             "delay": 15,
             "body" : "OH HI HELLO :D<br>OH HI HELLO :D<br>VERY VERY GOOD MORNING<br>SPAVE<br>VERY VERY GOOD MORNING",
             "discard" : false,
@@ -13,11 +11,20 @@
         },
         {
             "id" : "loper2",
-            "icon" : "",
             "head" : "ROOT MESSAGE",
-            "hex" : "",
             "delay": 20,
             "body" : "ARE YOU A LIVE?<br>ARE YOU A LIVE?<br>ARE YOU PLAYER?",
+            "discard" : false,
+            "timestamp" : 1796822044,
+            "threshold" : 12000
+        },
+        {
+            "id" : "exectest",
+            "icon" : "bals",
+            "head" : "ROOT MESSAGE",
+            "hex" : "#ffffff",
+            "exec" : "forceR>S2|forceM>db",
+            "body" : "YOU WILL DIE SOON.<br><br>",
             "discard" : false,
             "timestamp" : 1796822044,
             "threshold" : 12000
