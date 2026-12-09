@@ -22,5 +22,16 @@
             "timestamp" : 1796799517,
             "threshold" : 12000
         },
+        {
+            "id" : "sustingus",
+            "icon" : "",
+            "head" : "ROOT MESSAGE",
+            "hex" : "",
+            "delay": 0,
+            "body" : "<br><br><br>Sustingus!<br><br><br>",
+            "discard" : false,
+            "timestamp" : 1796799517,
+            "threshold" : 12000
+        },
     ]
 }
