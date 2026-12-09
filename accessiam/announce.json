@@ -1,11 +1,11 @@
 {
     "messages" : [
         {
-            "id" : "fuckfEvil",
-            "icon" : "bals",
-            "head" : "Sample Text",
-            "hex" : "#ff0000",
-            "body" : "hey Gamers !!<br><br>This is an EVIL test message!",
+            "id" : "gaster1",
+            "icon" : "",
+            "head" : "",
+            "hex" : "",
+            "body" : "ARE YOU THERE?<br><br>ARE WE CONNECTED?<br><br>EXCELLENT.",
             "discard" : false,
             "timestamp" : 1796799517,
             "threshold" : 12000
