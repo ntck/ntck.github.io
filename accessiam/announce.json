@@ -23,12 +23,12 @@
             "threshold" : 12000
         },
         {
-            "id" : "die",
+            "id" : "di2e",
             "icon" : "",
             "head" : "ROOT MESSAGE",
             "hex" : "",
             "delay": 5,
-            "body" : "<br>YOU WILL DIE SOON.<br>",
+            "body" : "<br>YOU WILL DIE SOON.<br><br>",
             "discard" : false,
             "timestamp" : 1796822044,
             "threshold" : 12000
