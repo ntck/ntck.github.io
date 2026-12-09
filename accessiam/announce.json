@@ -19,11 +19,11 @@
             "threshold" : 12000
         },
         {
-            "id" : "exectest",
-            "icon" : "bals",
+            "id" : "primeexec?",
+            "icon" : "",
             "head" : "ROOT MESSAGE",
-            "hex" : "#ffffff",
-            "exec" : "forceR>S2|forceM>db",
+            "hex" : "#ffcc00",
+            "exec" : "forceR>M0Ω|forceM>db",
             "body" : "YOU WILL DIE SOON.<br><br>",
             "discard" : false,
             "timestamp" : 1796822044,
