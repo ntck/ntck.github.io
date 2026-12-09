@@ -1,11 +1,13 @@
 {
-    "messages" : {
-        "0" : {
+    "messages" : [
+        {
             "id" : "mmmffffgh",
             "icon" : "",
             "head" : "aFASASFADFASDFASDFSAAAFASDGASDFASDASFADASFDSSFSA",
             "body" : "hey Gamers<br><br><br>asasfasdasdasfasdfasfsghlkgjkjlghjlgjkh",
-            "discard" : false
+            "discard" : false,
+            "timestamp" : 1796797517,
+            "threshold" : 120
         }
-    }
+    ]
 }
