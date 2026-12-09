@@ -8,7 +8,7 @@
             "delay": 0,
             "body" : "OH HI HELLO :D<br>OH HI HELLO :D<br>VERY VERY GOOD MORNING<br>SPAVE<br>VERY VERY GOOD MORNING",
             "discard" : false,
-            "timestamp" : 1796799517,
+            "timestamp" : 1796822044,
             "threshold" : 12000
         },
         {
@@ -18,17 +18,6 @@
             "hex" : "",
             "delay": 5,
             "body" : "ARE YOU A LIVE?<br>ARE YOU A LIVE?<br>ARE YOU PLAYER?",
-            "discard" : false,
-            "timestamp" : 1796799517,
-            "threshold" : 12000
-        },
-        {
-            "id" : "sustingus",
-            "icon" : "",
-            "head" : "ROOT MESSAGE",
-            "hex" : "",
-            "delay": 0,
-            "body" : "<br><br><br>Sustingus!<br><br><br>",
             "discard" : false,
             "timestamp" : 1796822044,
             "threshold" : 12000
