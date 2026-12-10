@@ -9,7 +9,7 @@
             "body" : "DISTORT.<br><br>",
             "discard" : false,
             "timestamp" : 1796892048,
-            "threshold" : 1200
+            "threshold" : 22000
         }
     ],
     "messagesOff" : [
