@@ -7,7 +7,7 @@
             "hex" : "#ffcc00",
             "exec" : "carmen>",
             "body" : "DISTORT.<br><br>",
-            "discard" : false,
+            "discard" : true,
             "timestamp" : 1796892048,
             "threshold" : 22000
         }
