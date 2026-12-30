@@ -1,3 +1,15 @@
 {
-    "messages" : []
+    "messages" : [
+        {
+            "id" : "carmen",
+            "icon" : "",
+            "head" : "ROOT MESSAGE",
+            "hex" : "#ffcc00",
+            "exec" : "carmen>",
+            "body" : "DISTORT.<br><br>",
+            "discard" : false,
+            "timestamp" : 1796892048,
+            "threshold" : 22000
+        }
+    ]
 }
